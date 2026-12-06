@@ -49,6 +49,14 @@ React, Spring Boot, MySQL로 화면부터 서버와 데이터베이스까지 직
 
 [💻 원본 소스코드 및 프로젝트 소개](https://github.com/Sangjining/Team-Mate#readme)
 
+### 🛍️ Dopping — 크라우드펀딩 쇼핑몰
+
+**팀 프로젝트 | 팀장 · React 프론트엔드 개발**
+
+관리자 대시보드와 회원·펀딩·결제·문의 관리 화면을 구현했습니다. 펀딩 등록 폼에서 입력한 데이터를 메인 목록과 연결하고, 상품 상세 화면에 PortOne(아임포트) 테스트 결제를 연동했습니다.
+
+[💻 원본 소스코드 및 프로젝트 소개](https://github.com/Sangjining/Dopping#readme)
+
 ---
 
 <div align="center">
